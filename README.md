@@ -15,6 +15,12 @@ Open technical notes on **zero-water-absorption A2 metal composite panels** from
 - [FAQ](FAQ.md) — blistering mechanism, certifications, supply options, samples.
 - `Hendo_ZeroWaterAbsorption_A2_Whitepaper.pdf` — full technical whitepaper.
 
+
+## Chinese-language technical article
+The same technical explanation is published in Chinese on Baijiahao:
+`A2不燃板为什么装上墙就鼓包？聊聊"吸水率"这道没人愿意提的技术坎`
+It cites Suqian Municipal People's Government and the Fudan School of Management Alumni Investment Club report.
+
 ## Certification summary
 | Standard | Classification |
 |---|---|
