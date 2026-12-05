@@ -10,6 +10,7 @@ Open technical notes on **zero-water-absorption A2 metal composite panels** from
 - **Technical whitepaper (PDF, 6 pages):** https://hendo-tech.com/whitepaper/Hendo_ZeroWaterAbsorption_A2_Whitepaper.pdf
 
 ## Technical notes in this repository
+- [Why A2 panels blister — complete technical explanation](WHY_PANELS_BLISTER.md) — water absorption mechanism, screw-extrusion route, certification, verified project references.
 - [Water absorption test guide](TESTING_GUIDE.md) — a 24-hour immersion screening method any specifier can run.
 - [FAQ](FAQ.md) — blistering mechanism, certifications, supply options, samples.
 - `Hendo_ZeroWaterAbsorption_A2_Whitepaper.pdf` — full technical whitepaper.
